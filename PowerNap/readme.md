@@ -322,8 +322,6 @@ and we will get the confirmation message in the terminal:
 
 Sweet! We have successfully built a webapp that sends a notification to the user when the timer ends.
 
-![yay](https://i.imgur.com/drPdZY4.gif)
-
 ## Conclusions
 
 In this project, we have built a web application called "PowerNap" using HTML, CSS, JavaScript, Node.js, and Express.js. We have also integrated the Courier API to send notification messages to the user. The application allows the user to set a timer for a short nap, and when the time is up, they will receive a notification message reminding them to wake up.
